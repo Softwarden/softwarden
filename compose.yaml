@@ -146,7 +146,7 @@ services:
     # Pinned to an exact release (upgrade runbook, "Pinned images"); a minor bump is a reviewed change, never a pull.
     # Debian trixie, the base `postgres:17` resolved to when installs were created: keeping the C library the same
     # keeps the database's text collation (and so its indexes) valid.
-    image: postgres:17.11-trixie@sha256:ff87138949ad9a46f32ff23bd6852b52ce024a13dffe9b4087be98292cdd3b4f
+    image: postgres:17.12-trixie@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
     # Not read-only (PostgreSQL writes its socket and lock files outside the data volume), but no new privileges and
     # only the capabilities the image's entrypoint uses as root: fix the data directory's owner and mode (CHOWN,
     # FOWNER, DAC_OVERRIDE, which also reads the password file), then drop to the postgres user (SETUID, SETGID).
